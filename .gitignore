@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+_pred/
+_pred_usage.jsonl
+.pytest_cache/
