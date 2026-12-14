@@ -102,15 +102,3 @@ optional T5 refinement stage, install `torch` and `transformers`, put a
 sequence-to-sequence checkpoint under `models_t5/flan-distill/`, and unset
 `NO_LOCAL_MODEL`.
 
-# 5. Citation
-
-```bibtex
-@inproceedings{zhou2026logprune,
-  title     = {LogPrune: Low-Cost Hybrid Parser Collaboration with Deterministic
-               Verification for Log Parsing},
-  author    = {Zhou, Sirui and Zhou, Hongwei and Wang, Chao and Yang, Xiaomei and
-               Zhang, Yuchen and Wang, Yongwei},
-  booktitle = {ICDF2C},
-  year      = {2026}
-}
-```
